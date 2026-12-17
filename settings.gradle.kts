@@ -2,9 +2,11 @@
 pluginManagement {
     repositories {
         google()
-        mavenCentral()
         maven {
-            url = uri("https://repo1.maven.org/maven2")
+            url = uri("https://maven.aliyun.com/repository/gradle-plugin")
+        }
+        maven {
+            url = uri("https://maven.aliyun.com/repository/central")
         }
         gradlePluginPortal()
     }
@@ -14,9 +16,8 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
-        mavenCentral()
         maven {
-            url = uri("https://repo1.maven.org/maven2")
+            url = uri("https://maven.aliyun.com/repository/central")
         }
     }
 }
